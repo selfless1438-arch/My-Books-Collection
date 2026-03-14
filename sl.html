@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Background Change</title>
+    <style>
+        input {
+            padding: 10px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+            outline: none;
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+        }
+
+        /* Input focus */
+        input:focus {
+            background-color: #e0f7fa;
+            border-color: #0097a7;
+        }
+
+        /* Link hover or focus */
+        a {
+            display: inline-block;
+            padding: 5px 10px;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        a:hover,
+        a:focus {
+            background-color: orange;
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Focus Effect Example</h2>
+    <input type="text" placeholder="Click here to focus">
+    <br><br>
+    <a href="#">Click or Tab to Focus</a>
+
+</body>
+
+</html>
